@@ -32,8 +32,11 @@ public class ProductServiceImpl implements ProductService {
         existing.setCategory(product.getCategory());
         existing.setImage(product.getImage());
 
+        existing.setPrice(product.getPrice());
+
         return productRepository.save(existing);
     }
+
 
     @Override
     public Product getProductById(Long id) {
